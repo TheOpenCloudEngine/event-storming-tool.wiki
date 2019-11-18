@@ -1,6 +1,7 @@
 ## Data Structure
 
-![Diagram_finish2](https://user-images.githubusercontent.com/54785805/69021369-e8c63800-09fa-11ea-8307-624cff50b369.png)
+![image](https://user-images.githubusercontent.com/54785805/69035870-01991280-0a28-11ea-9cfd-17af2d277e95.png)
+
 
 * JSON 예시
 
@@ -23,7 +24,7 @@
 
    {
       "_type": "org.uengine.model.BoundedContext",
-      "name": "order",
+      "name": "orderBoundary",
       "aggregates": [],
       "ports": 8081
     }
@@ -34,16 +35,30 @@
     {
           "_type": "org.uengine.model.Aggregate",
           "name": "Order",
+          "namePascalCase": "Order",
+          "nameCamelCase": "order",   
+          "boundedContext":"orderBoundary",
           "aggregateRoot": {
             "_type": "org.uengine.model.ClassDefinition",
             "fieldDescriptors": [
               {
                 "_type": "org.uengine.model.FieldDescriptor",
-                "name": "id",
+             
                 "className": "Long",
+                "name": "id",
+                "nameCamelCase": "id",
+                "namePascalCase": "Id",
                 "isKey": true
               }
-            ]
+            ],
+          "keyFieldDescriptor": {
+              "_type": "org.uengine.model.FieldDescriptor",
+              "className": "Long",
+              "name": "id",
+              "nameCamelCase": "id",
+              "namePascalCase": "Id",
+              "isKey": true
+            }
           },
           "events": [],
           "commands": [],
@@ -57,7 +72,10 @@
     {
           "_type": "org.uengine.model.Event",
           "name": "ordered",
-          "aggregateName": "Order",
+          "namePascalCase": "Order",
+          "nameCamelCase": "order",
+          "aggregate":[],
+          "boundedContext": "orderBoundary",
           "fieldDescriptors": [
                {
                   "_type": "org.uengine.model.FieldDescriptor",
@@ -76,7 +94,10 @@
      {
             "_type": "org.uengine.model.Command",
             "name": "order",
-            "aggregateName": "Order",
+            "namePascalCase": "Order",
+            "nameCamelCase":"order",
+            "aggregate": [] ,
+            "boundedContext": "orderBoundary",       
             "restfulType": "GET",
             "fieldDescriptors": [
                {
@@ -94,8 +115,11 @@
       {
            "_type": "org.uengine.model.Policy",
            "name": "OrderReceived",
-           "aggregateName": "Delivery",
+           "namePascalCase": "OrderReceived",
+           "nameCamelCase": "orderReceived",
+           "aggregate": [],
            "eventToPolicy": "Pub/Sub",
+           "boundedContext": "orderBoundary",       
            "relationEventInfo": 
              {
                 "_type": "org.uengine.model.Event",
