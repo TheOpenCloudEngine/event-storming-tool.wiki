@@ -3,16 +3,23 @@
 ![Diagram_finish2](https://user-images.githubusercontent.com/54785805/69021369-e8c63800-09fa-11ea-8307-624cff50b369.png)
 
 * JSON 예시
-```
-* model
+
+* Model
+```json 
    {   
         "_type":"org.uengine.model.DomainModel",
         "boundedContexts":[
-          { "_type":"org.uengine.model.BoundedContext","name":"order","aggregates":[] }
+           { 
+             "_type":"org.uengine.model.BoundedContext",
+             "name":"order",
+             "aggregates":[] 
+           }
          ]
    }
+```
 
 * BoundedContext
+```json 
 
    {
       "_type": "org.uengine.model.BoundedContext",
@@ -20,8 +27,10 @@
       "aggregates": [],
       "ports": 8081
     }
+```
 
 * Aggregate
+```json 
     {
           "_type": "org.uengine.model.Aggregate",
           "name": "Order",
@@ -41,12 +50,14 @@
           "policies": [],
        
     }
+```
 
 * Event
+```json 
     {
           "_type": "org.uengine.model.Event",
           "name": "ordered",
-          "aggregateName": "Order"
+          "aggregateName": "Order",
           "fieldDescriptors": [
                {
                   "_type": "org.uengine.model.FieldDescriptor",
@@ -58,12 +69,14 @@
            "eventToPolicy": "Pub/Sub",
            "trigger": "@PrePersist",
      }
+```
 
 * Command
+```json 
      {
             "_type": "org.uengine.model.Command",
             "name": "order",
-            "aggregateName": "Order"
+            "aggregateName": "Order",
             "restfulType": "GET",
             "fieldDescriptors": [
                {
@@ -74,9 +87,10 @@
                }
              ]
       }
+```
 
 * Policy
-
+```json 
       {
            "_type": "org.uengine.model.Policy",
            "name": "OrderReceived",
@@ -87,7 +101,7 @@
                 "_type": "org.uengine.model.Event",
                 "name": "evnet",
                 "namePascalCase": "Evnet",
-                "aggregateName": "Order"
+                "aggregateName": "Order",
                 "fieldDescriptors": [
                     {
                       "_type": "org.uengine.model.FieldDescriptor",
