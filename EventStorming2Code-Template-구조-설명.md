@@ -1,6 +1,6 @@
 ## Data Structure
 
-![image](https://user-images.githubusercontent.com/54785805/69035870-01991280-0a28-11ea-9cfd-17af2d277e95.png)
+![image](https://user-images.githubusercontent.com/54785805/69495454-97420f80-0f0a-11ea-9f0f-41037a79eb62.png)
 
 
 * JSON 예시
