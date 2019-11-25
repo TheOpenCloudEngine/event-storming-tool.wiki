@@ -1,6 +1,6 @@
 #### * Example에서 사용한 template은 spring-boot template 이다. *
 # Example EventStorming
-![image](https://user-images.githubusercontent.com/16382067/69512648-322cff00-0f88-11ea-9303-988a474f31ff.png)
+![image](https://user-images.githubusercontent.com/16382067/69516173-3c54fa80-0f94-11ea-8e23-fecfe770c0ee.png)
 
 # Example Json
 ### 상단의 EventStorming을 Json 객체로 전환하면 아래와 같다.
