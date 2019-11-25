@@ -749,7 +749,7 @@
 
 ## Model
 
-* Bounded Context들을 가지는 최상위 객체이며, 선택된 template의 for-model 내부의 Template들을 1회 생성한다.
+* Bounded Context들을 가지는 최상위 객체이다.
 
 ```json
 {
@@ -762,7 +762,7 @@
 
 ## Bounded Context
 
-* Aggregate들을 가지는 객체이며, 선택된 template들을 Project 별로 생성한다. (for-model 폴더 제외)
+* Aggregate들을 가지는 객체이며, 선택된 template들을 Project 별로 생성한다.
 ex) pom.xml, Applicaiton.java 등...
 ```JSON
 {
@@ -790,7 +790,7 @@ ex) pom.xml, Applicaiton.java 등...
 ```
 
 ## Aggregate
-* Aggregate는 Event, Command, Policy를 가지는 객체이며 Aggregate안에 속해있는 Event, Command, Policy를 통하여 파일을 생성한다.
+* Aggregate는 Event, Command, Policy를 가지는 객체이며, Aggregate안에 속해있는 Event, Command, Policy를 통하여 파일을 생성한다.
 
 ```json
 {
