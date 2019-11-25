@@ -1,4 +1,7 @@
-#### * Example에서 사용한 template은 spring-boot template 이다. *
+# Data Structure
+* EventStorming 객체의 전체적인 구조는 아래의 ClassDiagram과 같다.
+![image](https://user-images.githubusercontent.com/54785805/69495454-97420f80-0f0a-11ea-9f0f-41037a79eb62.png)
+
 # Example EventStorming
 ![image](https://user-images.githubusercontent.com/16382067/69516173-3c54fa80-0f94-11ea-8e23-fecfe770c0ee.png)
 
