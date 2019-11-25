@@ -967,7 +967,4 @@ ex) pom.xml, Applicaiton.java 등...
 ```
 
 # Template 작성 방법
-
-
-# Template 생성관련 영상
-[![Youtube](http://img.youtube.com/vi/SGlCX_1-PCI/0.jpg)](https://youtu.be/SGlCX_1-PCI)
+[[Template Engine 사용 예제]]
