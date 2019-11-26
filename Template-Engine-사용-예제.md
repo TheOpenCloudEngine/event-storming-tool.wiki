@@ -1,4 +1,8 @@
-# Template 구조 설명
+# Template 생성관련 영상
+* Example) Hello-World   
+[![Youtube](http://img.youtube.com/vi/SGlCX_1-PCI/0.jpg)](https://youtu.be/SGlCX_1-PCI)
+
+# Template 예제 설명
 ## 1. 사용할 데이터
 <details>
 <summary>EventStorming to JSON Example Open/Close</summary>
@@ -986,6 +990,3 @@ public class Order {
 
 ```
 
-# Template 생성관련 영상
-* Example) Hello-World   
-[![Youtube](http://img.youtube.com/vi/SGlCX_1-PCI/0.jpg)](https://youtu.be/SGlCX_1-PCI)
